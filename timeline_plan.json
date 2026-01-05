@@ -1,0 +1,25 @@
+{
+  "insertions": [
+    {
+      "start_sec": 8,
+      "duration_sec": 2,
+      "broll_id": "broll_3",
+      "confidence": 0.85,
+      "reason": "Visual reinforces the hygiene concern mentioned by the speaker"
+    },
+    {
+      "start_sec": 18,
+      "duration_sec": 2,
+      "broll_id": "broll_3",
+      "confidence": 0.85,
+      "reason": "Visual reinforces the hygiene concern mentioned by the speaker"
+    },
+    {
+      "start_sec": 30,
+      "duration_sec": 2,
+      "broll_id": "broll_3",
+      "confidence": 0.85,
+      "reason": "Visual reinforces the hygiene concern mentioned by the speaker"
+    }
+  ]
+}
